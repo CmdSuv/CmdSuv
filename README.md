@@ -8,10 +8,10 @@
 
 <br />
 
-[![Linux Kernel Lore](https://img.shields.io/badge/lore.kernel.org-Patches-161b22?style=flat-square&logo=linux&logoColor=FCC624)](https://lore.kernel.org/all/?q=f%3Amenguomary%40gmail.com)
-[![GitHub Profile](https://img.shields.io/badge/GitHub-@CmdSuv-161b22?style=flat-square&logo=github&logoColor=f0f6fc)](https://github.com/CmdSuv)
-[![Email](https://img.shields.io/badge/Email-menguomary%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=70a5fd)](mailto:menguomary@gmail.com)
-![Location](https://img.shields.io/badge/Location-Ankara%2C%20Turkey-161b22?style=flat-square&logoColor=38bdae)
+[![Linux Kernel Lore](https://img.shields.io/badge/lore.kernel.org-Patches-161b22?style=flat-square&labelColor=21262d&logo=linux&logoColor=FCC624)](https://lore.kernel.org/all/?q=f%3Amenguomary%40gmail.com)
+[![GitHub Profile](https://img.shields.io/badge/GitHub-@CmdSuv-161b22?style=flat-square&labelColor=21262d&logo=github&logoColor=f0f6fc)](https://github.com/CmdSuv)
+[![Email](https://img.shields.io/badge/Email-menguomary%40gmail.com-161b22?style=flat-square&labelColor=21262d&logo=gmail&logoColor=70a5fd)](mailto:menguomary@gmail.com)
+![Location](https://img.shields.io/badge/Location-Ankara%2C%20Turkey-161b22?style=flat-square&labelColor=21262d)
 
 </div>
 
@@ -50,22 +50,11 @@ I'm **Omar Yiğitcan Mengü** — an **Anti-Cheat & Kernel-Level Systems Develop
 
 ### Core Engineering Domains
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h4>Anti-Cheat Engineering</h4>
-      Runtime integrity verification, packet-level detection logic, inline unhooking, PCIe DMA detection, and user/kernel-mode bypass analysis.
-    </td>
-    <td width="33%" valign="top">
-      <h4>Kernel-Level Systems</h4>
-      OS internals, filesystems, memory &amp; locking invariants, syscall paths, driver auditing with <code>sparse</code>, <code>smatch</code>, and <code>Coccinelle</code>.
-    </td>
-    <td width="33%" valign="top">
-      <h4>Low-Level Forensics</h4>
-      Live memory forensics, binary &amp; instruction-level analysis, execution tracing, eBPF/IOMMU inspection, and DFIR artifact tooling.
-    </td>
-  </tr>
-</table>
+| Domain | Focus |
+| :--- | :--- |
+| **Anti-Cheat Engineering** | Runtime integrity verification, packet-level detection logic, inline unhooking, PCIe DMA detection, and user/kernel-mode bypass analysis |
+| **Kernel-Level Systems** | OS internals, filesystems, memory & locking invariants, syscall paths, and driver auditing with `sparse`, `smatch`, and `Coccinelle` |
+| **Low-Level Forensics** | Live memory forensics, binary & instruction-level analysis, execution tracing, eBPF/IOMMU inspection, and DFIR artifact tooling |
 
 ---
 
