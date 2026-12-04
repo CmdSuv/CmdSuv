@@ -1,0 +1,85 @@
+<svg width="825" height="195" viewBox="0 0 825 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Omar Yiğitcan Mengü - Anti-Cheat and Kernel-Level Systems Developer">
+  <title>Omar Yiğitcan Mengü (@CmdSuv) — Anti-Cheat &amp; Kernel-Level Systems Developer</title>
+  <defs>
+    <linearGradient id="bg-hero-light" x1="0" y1="0" x2="825" y2="195" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f6f8fa"/>
+    </linearGradient>
+    <linearGradient id="accent-bar-light" x1="0" y1="0" x2="825" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0969da"/>
+      <stop offset="52%" stop-color="#8250df"/>
+      <stop offset="100%" stop-color="#1a7f37"/>
+    </linearGradient>
+    <radialGradient id="glow-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 20) rotate(25) scale(340 150)">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card-clip-light">
+      <rect x="0.75" y="0.75" width="823.5" height="193.5" rx="10"/>
+    </clipPath>
+  </defs>
+  <style>
+    .prompt { font: 600 11.5px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; fill: #656d76; }
+    .prompt-accent { font: 600 11.5px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; fill: #1a7f37; }
+    .name { font: 800 28px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1f2328; }
+    .handle { font: 600 14px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; fill: #656d76; }
+    .role { font: 700 14px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #0969da; }
+    .tagline { font: 500 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #24292f; }
+    .pill-text { font: 600 11px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; fill: #24292f; }
+    .sec-title { font: 700 10.5px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; fill: #8250df; letter-spacing: 1.2px; }
+    .kv-key { font: 600 11px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; fill: #656d76; }
+    .kv-val { font: 600 11px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; fill: #1f2328; }
+    .kv-ring { font: 600 11px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; fill: #1a7f37; }
+  </style>
+
+  <g clip-path="url(#card-clip-light)">
+    <rect x="0.75" y="0.75" width="823.5" height="193.5" rx="10" fill="url(#bg-hero-light)"/>
+    <rect x="0.75" y="0.75" width="823.5" height="193.5" fill="url(#glow-light)"/>
+    <rect x="0" y="0" width="825" height="3.5" fill="url(#accent-bar-light)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="823.5" height="193.5" rx="10" stroke="#d0d7de" stroke-width="1.2"/>
+
+  <!-- Left Identity Panel -->
+  <circle cx="38" cy="36" r="3.5" fill="#1a7f37"/>
+  <text x="49" y="40" class="prompt"><tspan class="prompt-accent">omar@kernel</tspan>:~/src$ uname -srm</text>
+
+  <text x="34" y="80" class="name">Omar Yiğitcan Mengü<tspan dx="10" class="handle">@CmdSuv</tspan></text>
+
+  <text x="34" y="106" class="role">Anti-Cheat &amp; Kernel-Level Systems Developer</text>
+  <text x="34" y="128" class="tagline">OS Internals · Memory Forensics · Upstream Linux Kernel Contributor</text>
+
+  <!-- Tech Pills -->
+  <rect x="34" y="148" width="82" height="24" rx="6" fill="#eaeef2" stroke="#d0d7de" stroke-width="1"/>
+  <text x="75" y="164" text-anchor="middle" class="pill-text">C / C++20</text>
+
+  <rect x="124" y="148" width="92" height="24" rx="6" fill="#eaeef2" stroke="#d0d7de" stroke-width="1"/>
+  <text x="170" y="164" text-anchor="middle" class="pill-text">x86-64 ASM</text>
+
+  <rect x="224" y="148" width="102" height="24" rx="6" fill="#eaeef2" stroke="#d0d7de" stroke-width="1"/>
+  <text x="275" y="164" text-anchor="middle" class="pill-text">Linux Kernel</text>
+
+  <rect x="334" y="148" width="106" height="24" rx="6" fill="#eaeef2" stroke="#d0d7de" stroke-width="1"/>
+  <text x="387" y="164" text-anchor="middle" class="pill-text">Ring-0 / eBPF</text>
+
+  <!-- Vertical Divider -->
+  <line x1="518" y1="28" x2="518" y2="170" stroke="#d8dee4" stroke-width="1.2"/>
+
+  <!-- Right Telemetry Panel -->
+  <text x="542" y="42" class="sec-title">SYSTEM TELEMETRY</text>
+  <line x1="542" y1="51" x2="792" y2="51" stroke="#d8dee4" stroke-width="1"/>
+
+  <text x="542" y="74" class="kv-key">FOCUS</text>
+  <text x="618" y="74" class="kv-val">Anti-Cheat &amp; OS Internals</text>
+
+  <text x="542" y="97" class="kv-key">UPSTREAM</text>
+  <text x="618" y="97" class="kv-val">Linux · curl · FreeDOS</text>
+
+  <text x="542" y="120" class="kv-key">STACK</text>
+  <text x="618" y="120" class="kv-val">C · C++ · ASM · Java · Py</text>
+
+  <text x="542" y="143" class="kv-key">BASE</text>
+  <text x="618" y="143" class="kv-val">Ankara, Turkey</text>
+
+  <text x="542" y="166" class="kv-key">PRIVILEGE</text>
+  <text x="618" y="166" class="kv-ring">RING 0 (KERNEL) / RING 3</text>
+</svg>
