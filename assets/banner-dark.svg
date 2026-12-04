@@ -19,11 +19,9 @@
     </clipPath>
   </defs>
   <style>
-    .prompt { font: 400 12px Consolas, 'Cascadia Mono', Menlo, monospace; fill: #8b949e; }
-    .prompt-accent { font: 400 12px Consolas, 'Cascadia Mono', Menlo, monospace; fill: #38bdae; }
     .name { font: 700 26px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #f0f6fc; }
     .handle { font: 400 14px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #8b949e; }
-    .role { font: 600 14px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #70a5fd; }
+    .role { font: 600 14.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #70a5fd; }
     .tagline { font: 400 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #c9d1d9; }
     .pill-text { font: 600 11.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #c9d1d9; }
     .sec-title { font: 700 11px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #bf91f3; letter-spacing: 1px; }
@@ -39,47 +37,43 @@
   </g>
   <rect x="1" y="1" width="823" height="193" rx="10" stroke="#30363d" stroke-width="1.2"/>
 
-  <!-- Left Identity Panel -->
-  <circle cx="38" cy="36" r="3.5" fill="#38bdae"/>
-  <text x="50" y="40" class="prompt"><tspan class="prompt-accent">omar@kernel</tspan>:~/src$ uname -srm</text>
-
-  <text x="34" y="79" class="name">Omar Yiğitcan Mengü<tspan dx="10" class="handle">@CmdSuv</tspan></text>
-
-  <text x="34" y="106" class="role">Anti-Cheat &amp; Kernel-Level Systems Developer</text>
-  <text x="34" y="128" class="tagline">OS Internals · Memory Forensics · Upstream Linux Kernel Contributor</text>
+  <!-- Left Identity Panel (vertically symmetric) -->
+  <text x="34" y="61" class="name">Omar Yiğitcan Mengü<tspan dx="10" class="handle">@CmdSuv</tspan></text>
+  <text x="34" y="89" class="role">Anti-Cheat &amp; Kernel-Level Systems Developer</text>
+  <text x="34" y="113" class="tagline">OS Internals · Memory Forensics · Upstream Linux Kernel Contributor</text>
 
   <!-- Tech Pills -->
-  <rect x="34" y="148" width="84" height="25" rx="6" fill="#21262d" stroke="#30363d" stroke-width="1"/>
-  <text x="76" y="164" text-anchor="middle" class="pill-text">C / C++20</text>
+  <rect x="34" y="131" width="84" height="26" rx="6" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+  <text x="76" y="148" text-anchor="middle" class="pill-text">C / C++20</text>
 
-  <rect x="126" y="148" width="94" height="25" rx="6" fill="#21262d" stroke="#30363d" stroke-width="1"/>
-  <text x="173" y="164" text-anchor="middle" class="pill-text">x86-64 ASM</text>
+  <rect x="126" y="131" width="94" height="26" rx="6" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+  <text x="173" y="148" text-anchor="middle" class="pill-text">x86-64 ASM</text>
 
-  <rect x="228" y="148" width="98" height="25" rx="6" fill="#21262d" stroke="#30363d" stroke-width="1"/>
-  <text x="277" y="164" text-anchor="middle" class="pill-text">Linux Kernel</text>
+  <rect x="228" y="131" width="98" height="26" rx="6" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+  <text x="277" y="148" text-anchor="middle" class="pill-text">Linux Kernel</text>
 
-  <rect x="334" y="148" width="102" height="25" rx="6" fill="#21262d" stroke="#30363d" stroke-width="1"/>
-  <text x="385" y="164" text-anchor="middle" class="pill-text">Ring-0 / eBPF</text>
+  <rect x="334" y="131" width="102" height="26" rx="6" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+  <text x="385" y="148" text-anchor="middle" class="pill-text">Ring-0 / eBPF</text>
 
   <!-- Vertical Divider -->
-  <line x1="510" y1="26" x2="510" y2="170" stroke="#262c36" stroke-width="1.2"/>
+  <line x1="510" y1="28" x2="510" y2="168" stroke="#262c36" stroke-width="1.2"/>
 
-  <!-- Right Profile Panel -->
-  <text x="534" y="40" class="sec-title">SYSTEM TELEMETRY</text>
-  <line x1="534" y1="49" x2="794" y2="49" stroke="#262c36" stroke-width="1"/>
+  <!-- Right Profile Panel (vertically symmetric) -->
+  <text x="534" y="46" class="sec-title">SYSTEM TELEMETRY</text>
+  <line x1="534" y1="55" x2="794" y2="55" stroke="#262c36" stroke-width="1"/>
 
-  <text x="534" y="74" class="kv-key">FOCUS</text>
-  <text x="616" y="74" class="kv-val">Anti-Cheat &amp; OS Internals</text>
+  <text x="534" y="76" class="kv-key">FOCUS</text>
+  <text x="616" y="76" class="kv-val">Anti-Cheat &amp; OS Internals</text>
 
   <text x="534" y="97" class="kv-key">UPSTREAM</text>
   <text x="616" y="97" class="kv-val">Linux, curl, FreeDOS, Grim</text>
 
-  <text x="534" y="120" class="kv-key">STACK</text>
-  <text x="616" y="120" class="kv-val">C, C++, ASM, Java, Python</text>
+  <text x="534" y="118" class="kv-key">STACK</text>
+  <text x="616" y="118" class="kv-val">C, C++, ASM, Java, Python</text>
 
-  <text x="534" y="143" class="kv-key">LOCATION</text>
-  <text x="616" y="143" class="kv-val">Ankara, Turkey</text>
+  <text x="534" y="139" class="kv-key">LOCATION</text>
+  <text x="616" y="139" class="kv-val">Ankara, Turkey</text>
 
-  <text x="534" y="166" class="kv-key">LAYERS</text>
-  <text x="616" y="166" class="kv-ring">Ring-0 (Kernel) / Ring-3</text>
+  <text x="534" y="160" class="kv-key">LAYERS</text>
+  <text x="616" y="160" class="kv-ring">Ring-0 (Kernel) / Ring-3</text>
 </svg>
