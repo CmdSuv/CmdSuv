@@ -6,7 +6,7 @@
 
 <br />
 
-<img align="right" src="./assets/portrait.png" alt="CmdSuv" width="156" />
+<img align="right" src="./assets/portrait.gif" alt="CmdSuv" width="164" />
 
 <p>
   <img src="./assets/tr-flag.gif" alt="Türkiye" height="22" align="absmiddle" />
