@@ -4,10 +4,6 @@
   <img alt="Omar Yiğitcan Mengü — Systems, Kernel &amp; Anti-Cheat Engineering" src="./assets/banner-dark.svg" width="820" />
 </picture>
 
-<br />
-
-<img align="right" src="./assets/portrait.gif" alt="CmdSuv" width="164" />
-
 <p>
   <img src="./assets/tr-flag.gif" alt="Türkiye" height="22" align="absmiddle" />
   &nbsp;&nbsp;<em>Low-level security, OS internals, and digital forensics.</em>
@@ -17,7 +13,7 @@ I build anti-cheat systems, binary &amp; memory forensic analyzers, and hardened
 
 Most of my time goes into reading kernel code, chasing subtle memory and locking bugs, and sending fixes upstream.
 
-<br clear="right" />
+<br />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-upstream-dark.svg" />
@@ -45,9 +41,9 @@ Most of my time goes into reading kernel code, chasing subtle memory and locking
 
 <br />
 
----
-
-<p>
+<div align="center">
+  <img src="./assets/portrait.gif" alt="CmdSuv" width="320" />
+  <br /><br />
   <img src="./assets/tr-flag.gif" alt="Türkiye" height="16" align="absmiddle" />
   &nbsp;<sub><code>Ankara, Türkiye</code> &nbsp;·&nbsp; <a href="mailto:menguomary@gmail.com">menguomary@gmail.com</a> &nbsp;·&nbsp; <a href="https://lore.kernel.org/all/?q=f%3Amenguomary%40gmail.com">lore.kernel.org</a> &nbsp;·&nbsp; <a href="https://github.com/CmdSuv">@CmdSuv</a></sub>
-</p>
+</div>
