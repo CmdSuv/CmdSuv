@@ -4,7 +4,10 @@
   <img alt="Omar Yiğitcan Mengü — Systems, Kernel &amp; Anti-Cheat Engineering" src="./assets/banner-dark.svg" width="820" />
 </picture>
 
-I build low-level security tooling, anti-cheat systems, and forensic analyzers — mostly in **C**, **C++**, **Rust**, and **x86-64 Assembly**.
+<p>
+  <img src="./assets/tr-flag.gif" alt="Türkiye" height="24" align="absmiddle" />
+  &nbsp;&nbsp;I build low-level security tooling, anti-cheat systems, and forensic analyzers — mostly in <strong>C</strong>, <strong>C++</strong>, <strong>Rust</strong>, and <strong>x86-64 Assembly</strong>.
+</p>
 
 I like reading kernel code, chasing down memory and concurrency bugs, and sending fixes upstream.
 
@@ -30,4 +33,7 @@ I like reading kernel code, chasing down memory and concurrency bugs, and sendin
 
 ---
 
-<sub>[menguomary@gmail.com](mailto:menguomary@gmail.com) &nbsp;·&nbsp; [lore.kernel.org](https://lore.kernel.org/all/?q=f%3Amenguomary%40gmail.com) &nbsp;·&nbsp; [@CmdSuv](https://github.com/CmdSuv)</sub>
+<p>
+  <img src="./assets/tr-flag.gif" alt="Türkiye" height="16" align="absmiddle" />
+  &nbsp;<sub>Ankara, Turkey &nbsp;·&nbsp; <a href="mailto:menguomary@gmail.com">menguomary@gmail.com</a> &nbsp;·&nbsp; <a href="https://lore.kernel.org/all/?q=f%3Amenguomary%40gmail.com">lore.kernel.org</a> &nbsp;·&nbsp; <a href="https://github.com/CmdSuv">@CmdSuv</a></sub>
+</p>
