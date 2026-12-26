@@ -1,0 +1,9 @@
+<svg width="820" height="36" viewBox="0 0 820 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .num { font: 500 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #6e7681; letter-spacing: 1.5px; }
+    .hdr { font: italic 400 20px Georgia, 'Times New Roman', serif; fill: #e6edf3; letter-spacing: 0.4px; }
+  </style>
+  <text x="0" y="22" class="num">02</text>
+  <text x="28" y="23" class="hdr">Selected Work</text>
+  <line x1="164" y1="18" x2="820" y2="18" stroke="#30363d" stroke-width="1"/>
+</svg>
