@@ -19,53 +19,53 @@
   <line x1="24" y1="47" x2="326" y2="47" stroke="#d8dee4" stroke-width="1"/>
   <g clip-path="url(#bar-clip-light)">
     <rect x="24.0" y="58.0" width="302.0" height="10.0" fill="#eaeef2"/>
-    <rect x="24.00" y="58.0" width="144.35" height="10.0" fill="#3572A5"/>
-    <rect x="168.35" y="58.0" width="133.22" height="10.0" fill="#f34b7d"/>
-    <rect x="301.58" y="58.0" width="12.30" height="10.0" fill="#555555"/>
-    <rect x="313.88" y="58.0" width="3.71" height="10.0" fill="#89e051"/>
-    <rect x="317.59" y="58.0" width="3.67" height="10.0" fill="#6E4C13"/>
-    <rect x="321.26" y="58.0" width="1.83" height="10.0" fill="#7355dd"/>
-    <rect x="323.09" y="58.0" width="1.81" height="10.0" fill="#2F2530"/>
-    <rect x="324.90" y="58.0" width="1.10" height="10.0" fill="#DA3434"/>
+    <rect x="24.00" y="58.0" width="138.92" height="10.0" fill="#3572A5"/>
+    <rect x="162.92" y="58.0" width="128.21" height="10.0" fill="#f34b7d"/>
+    <rect x="291.13" y="58.0" width="11.84" height="10.0" fill="#555555"/>
+    <rect x="302.97" y="58.0" width="11.83" height="10.0" fill="#012456"/>
+    <rect x="314.80" y="58.0" width="3.57" height="10.0" fill="#89e051"/>
+    <rect x="318.37" y="58.0" width="3.53" height="10.0" fill="#6E4C13"/>
+    <rect x="321.90" y="58.0" width="2.34" height="10.0" fill="#C1F12E"/>
+    <rect x="324.24" y="58.0" width="1.76" height="10.0" fill="#7355dd"/>
   </g>
   <g transform="translate(24, 95)">
     <circle cx="5" cy="-4" r="4.5" fill="#3572A5"/>
     <text x="16" y="0" class="lang-name">Python</text>
-    <text x="142" y="0" text-anchor="end" class="lang-pct">47.6%</text>
+    <text x="142" y="0" text-anchor="end" class="lang-pct">45.5%</text>
   </g>
   <g transform="translate(182, 95)">
     <circle cx="5" cy="-4" r="4.5" fill="#f34b7d"/>
     <text x="16" y="0" class="lang-name">C++</text>
-    <text x="142" y="0" text-anchor="end" class="lang-pct">44.0%</text>
+    <text x="142" y="0" text-anchor="end" class="lang-pct">42.0%</text>
   </g>
   <g transform="translate(24, 119)">
     <circle cx="5" cy="-4" r="4.5" fill="#555555"/>
     <text x="16" y="0" class="lang-name">C</text>
-    <text x="142" y="0" text-anchor="end" class="lang-pct">4.1%</text>
+    <text x="142" y="0" text-anchor="end" class="lang-pct">3.9%</text>
   </g>
   <g transform="translate(182, 119)">
+    <circle cx="5" cy="-4" r="4.5" fill="#012456"/>
+    <text x="16" y="0" class="lang-name">PowerShell</text>
+    <text x="142" y="0" text-anchor="end" class="lang-pct">3.9%</text>
+  </g>
+  <g transform="translate(24, 143)">
     <circle cx="5" cy="-4" r="4.5" fill="#89e051"/>
     <text x="16" y="0" class="lang-name">Shell</text>
     <text x="142" y="0" text-anchor="end" class="lang-pct">1.2%</text>
   </g>
-  <g transform="translate(24, 143)">
+  <g transform="translate(182, 143)">
     <circle cx="5" cy="-4" r="4.5" fill="#6E4C13"/>
     <text x="16" y="0" class="lang-name">Assembly</text>
     <text x="142" y="0" text-anchor="end" class="lang-pct">1.2%</text>
   </g>
-  <g transform="translate(182, 143)">
+  <g transform="translate(24, 167)">
+    <circle cx="5" cy="-4" r="4.5" fill="#C1F12E"/>
+    <text x="16" y="0" class="lang-name">Batchfile</text>
+    <text x="142" y="0" text-anchor="end" class="lang-pct">0.8%</text>
+  </g>
+  <g transform="translate(182, 167)">
     <circle cx="5" cy="-4" r="4.5" fill="#7355dd"/>
     <text x="16" y="0" class="lang-name">C#</text>
     <text x="142" y="0" text-anchor="end" class="lang-pct">0.6%</text>
-  </g>
-  <g transform="translate(24, 167)">
-    <circle cx="5" cy="-4" r="4.5" fill="#2F2530"/>
-    <text x="16" y="0" class="lang-name">Brainfuck</text>
-    <text x="142" y="0" text-anchor="end" class="lang-pct">0.6%</text>
-  </g>
-  <g transform="translate(182, 167)">
-    <circle cx="5" cy="-4" r="4.5" fill="#DA3434"/>
-    <text x="16" y="0" class="lang-name">CMake</text>
-    <text x="142" y="0" text-anchor="end" class="lang-pct">0.4%</text>
   </g>
 </svg>
